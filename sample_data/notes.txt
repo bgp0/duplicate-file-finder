@@ -1,0 +1,4 @@
+Meeting notes — weekly sync
+- Review the release checklist
+- Confirm backup schedule for the file server
+- Plan next sprint tasks and owners
